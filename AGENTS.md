@@ -17,6 +17,6 @@ the extension repository, not to translations.
 
 People who prefer to translate in the browser can use Weblate: https://weblate.rob006.net/languages/tok/flarum2/ (AI agents can't access it).
 
-`CHANGELOG.md`, the translation status in `README.md`, `AGENTS.md`, `CLAUDE.md`, `.gitattributes`, `.gitignore`,
-`composer.json` and `extend.php` are also generated. Other files (like `LICENSE`) are maintained in this repository
-as usual.
+`CHANGELOG.md`, parts of `README*.md` between `<!-- *-start -->` and `<!-- *-stop -->` comments, `AGENTS.md`,
+`CLAUDE.md`, `.gitattributes`, `.gitignore`, `composer.json` and `extend.php` are also generated. Other files (like `LICENSE`)
+are maintained in this repository as usual.
